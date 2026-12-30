@@ -13,7 +13,7 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "dev": "reload -b -d public"
+    "dev": "reload -b -d public",
     "test": "echo \"Error: no test specified\" && exit 1"
   }
 }
